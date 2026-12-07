@@ -58,6 +58,22 @@
         "Retrato junto al chat: bienvenida, escritura, envío, pensamiento, respuesta, agradecimiento y error.",
         "Actualizar primero Rex a 0.11.0."
       ]
+    },
+    {
+      "Kind": "pet",
+      "Id": "rex.trueno",
+      "Name": "Trueno",
+      "Version": "1.0.0",
+      "MinimumRexVersion": "0.12.0",
+      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/v0.12.0/trueno-1.0.0.rexpet",
+      "Sha256": "93c4e323317e56de801e035c21a2bec1ea610f2abc5726a443060f36c3c2030d",
+      "Size": 17587214,
+      "Changes": [
+        "Primera versión de Trueno para Mary, personaje original adulto y musculoso con armadura, capa y martillo.",
+        "16 secuencias corporales (256 cuadros) y ocho estados del rostro (32 cuadros).",
+        "Saludos, avisos y respuestas dirigidos a Mary al seleccionar el personaje.",
+        "Actualizar primero Rex a 0.12.0."
+      ]
     }
   ]
 }

@@ -5,17 +5,16 @@
       "Kind": "rex",
       "Id": "rex",
       "Name": "Rex",
-      "Version": "0.11.0",
+      "Version": "0.12.0",
       "MinimumRexVersion": "0.9.0",
-      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/v0.11.0/Rex.0.11.0.exe",
-      "Sha256": "5010539999a00f0bb9d733c5f7662383e0f3e8f6011761b1dff9d5baeb2e40b4",
-      "Size": 86737005,
+      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/v0.12.0/Rex.0.12.0.exe",
+      "Sha256": "96ad906bed47cb7e971c522da2fddceaafc6ca7f7a41494bbdf282983689a771",
+      "Size": 86743091,
       "Changes": [
-        "Reika un 25% más grande, con escala uniforme entre poses.",
-        "Caminata con brazos alternados y descanso completo sostenido.",
-        "Ventana del rostro de Reika junto al chat con ocho estados de expresión.",
-        "Recuperación de mascotas ocultas accidentalmente o fuera de pantalla; reproducción sin fotogramas vacíos.",
-        "Requiere actualizar también Reika a 1.1.0 para recibir los nuevos recursos."
+        "Personalidad y destinataria configurables por mascota.",
+        "Soporte de Trueno 1.0.0 para Mary: saludos, avisos y respuestas dirigidos a ella.",
+        "Compatibilidad con Reika y paquetes anteriores conservada.",
+        "Actualizar Rex y después buscar Trueno desde Configuración → Mascotas virtuales."
       ]
     }
   ]
