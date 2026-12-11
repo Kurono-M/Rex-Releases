@@ -18,61 +18,60 @@
       "Kind": "pet",
       "Id": "rex.trex",
       "Name": "T-Rex",
-      "Version": "1.1.0",
-      "MinimumRexVersion": "0.9.1",
-      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/mascotas-1.1.0/trex-1.1.0.rexpet",
-      "Sha256": "e6fbab38f96b1a3dd87fab0f085b8ffab6846c64a12f964aa8966d7d9d6da406",
-      "Size": 9389824,
+      "Version": "1.2.0",
+      "MinimumRexVersion": "0.11.0",
+      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/mascotas-1.2.0/trex-1.2.0.rexpet",
+      "Sha256": "764aacd60402533393a80d9b90411805dfca9c3a6a32a3df20a8944160fa32ae",
+      "Size": 11464125,
       "Changes": [
-        "Auriculares y lentes integrados en ocho fotogramas musicales.",
-        "Se retiraron los accesorios flotantes."
+        "Cuadrículas de animación compatibles y poses alineadas.",
+        "Gesto del celular en reposo.",
+        "Mariposa en la animación de saludo."
       ]
     },
     {
       "Kind": "pet",
       "Id": "rex.trexa",
       "Name": "T-Rexa",
-      "Version": "1.1.0",
-      "MinimumRexVersion": "0.9.1",
-      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/mascotas-1.1.0/trexa-1.1.0.rexpet",
-      "Sha256": "dad9cddbece64366858641ec57f8df5a4fd294f24063c6b9a7d733d3c7e4bff1",
-      "Size": 8734534,
+      "Version": "1.2.0",
+      "MinimumRexVersion": "0.11.0",
+      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/mascotas-1.2.0/trexa-1.2.0.rexpet",
+      "Sha256": "5f3b3c5ad6a368ebf2d40a1aeb5d638eb2fc8f4012a5b1fd4bf3a445cf7d5192",
+      "Size": 10740836,
       "Changes": [
-        "Auriculares y lentes integrados en ocho fotogramas musicales.",
-        "Atlas propios con moño, pestañas, labios y uñas pintadas."
+        "Cuadrículas de animación compatibles y poses alineadas.",
+        "Gesto del celular en reposo.",
+        "Burbujas en la animación de saludo."
       ]
     },
     {
       "Kind": "pet",
       "Id": "rex.reika",
       "Name": "Reika",
-      "Version": "1.1.0",
+      "Version": "1.2.0",
       "MinimumRexVersion": "0.11.0",
-      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/v0.11.0/reika-1.1.0.rexpet",
-      "Sha256": "1f86a5fce043bad43f0749600f71a5d879b41ea3ad46b23bbb5aa06f0d02f751",
-      "Size": 15181576,
+      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/mascotas-1.2.0/reika-1.2.0.rexpet",
+      "Sha256": "72a877cc21a701379d5a697e4edc714a8669641de5570c414b20920a0f45d7e9",
+      "Size": 14716597,
       "Changes": [
-        "Caminata con alternancia de brazos y descanso sostenido sin cabeceos.",
-        "Tamaño aumentado un 25% y registro uniforme de las animaciones.",
-        "19 secuencias corporales: 304 fotogramas; ocho estados del rostro: 32 fotogramas.",
-        "Retrato junto al chat: bienvenida, escritura, envío, pensamiento, respuesta, agradecimiento y error.",
-        "Actualizar primero Rex a 0.11.0."
+        "Cuadrículas de animación compatibles y poses alineadas.",
+        "Gesto del celular en reposo.",
+        "Encuentro con el Alien bajito en la animación de saludo."
       ]
     },
     {
       "Kind": "pet",
       "Id": "rex.trueno",
       "Name": "Trueno",
-      "Version": "1.0.0",
+      "Version": "1.1.0",
       "MinimumRexVersion": "0.12.0",
-      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/v0.12.0/trueno-1.0.0.rexpet",
-      "Sha256": "93c4e323317e56de801e035c21a2bec1ea610f2abc5726a443060f36c3c2030d",
-      "Size": 17587214,
+      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/mascotas-1.2.0/trueno-1.1.0.rexpet",
+      "Sha256": "c41297290d8795afa22769ad0686e9f93198e392b8f2835a9ec7fb317790aa9e",
+      "Size": 17116129,
       "Changes": [
-        "Primera versión de Trueno para Mary, personaje original adulto y musculoso con armadura, capa y martillo.",
-        "16 secuencias corporales (256 cuadros) y ocho estados del rostro (32 cuadros).",
-        "Saludos, avisos y respuestas dirigidos a Mary al seleccionar el personaje.",
-        "Actualizar primero Rex a 0.12.0."
+        "Cuadrículas de animación compatibles y poses alineadas.",
+        "Gesto del celular en reposo.",
+        "Chispas del martillo en la animación de saludo."
       ]
     }
   ]
