@@ -5,16 +5,14 @@
       "Kind": "rex",
       "Id": "rex",
       "Name": "Rex",
-      "Version": "0.12.0",
+      "Version": "0.13.0",
       "MinimumRexVersion": "0.9.0",
-      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/v0.12.0/Rex.0.12.0.exe",
-      "Sha256": "96ad906bed47cb7e971c522da2fddceaafc6ca7f7a41494bbdf282983689a771",
-      "Size": 86743091,
+      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/v0.13.0/Rex.0.13.0.exe",
+      "Sha256": "5f06243d503af6ab9a49c55be037e1dadf4b40b4c04bbd50572d032e8ec9e009",
+      "Size": 86753023,
       "Changes": [
-        "Personalidad y destinataria configurables por mascota.",
-        "Soporte de Trueno 1.0.0 para Mary: saludos, avisos y respuestas dirigidos a ella.",
-        "Compatibilidad con Reika y paquetes anteriores conservada.",
-        "Actualizar Rex y después buscar Trueno desde Configuración → Mascotas virtuales."
+        "Guardá accesos directos a conversaciones de Codex con enlaces codex://threads/…",
+        "Organizá capturas por fecha y accesos en tarjetas compactas con grupos."
       ]
     }
   ]
