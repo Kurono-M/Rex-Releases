@@ -5,14 +5,14 @@
       "Kind": "rex",
       "Id": "rex",
       "Name": "Rex",
-      "Version": "0.13.0",
+      "Version": "0.13.1",
       "MinimumRexVersion": "0.9.0",
-      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/v0.13.0/Rex.0.13.0.exe",
-      "Sha256": "5f06243d503af6ab9a49c55be037e1dadf4b40b4c04bbd50572d032e8ec9e009",
-      "Size": 86753023,
+      "Url": "https://github.com/Kurono-M/Rex-Releases/releases/download/v0.13.1/Rex.0.13.1.exe",
+      "Sha256": "b86ab3a1d803e560d2ecb0370f9e3d91ba8b310798b1bb3a722c877308d2ebe1",
+      "Size": 86753020,
       "Changes": [
-        "Guardá accesos directos a conversaciones de Codex con enlaces codex://threads/…",
-        "Organizá capturas por fecha y accesos en tarjetas compactas con grupos."
+        "Agregá accesos directos a conversaciones de Codex con enlaces codex://threads/…",
+        "La versión 0.13.1 se ofrece como actualización a las instalaciones de Rex 0.13.0."
       ]
     }
   ]
